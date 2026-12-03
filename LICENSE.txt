@@ -1,0 +1,47 @@
+ZiFit
+Copyright (C) 2026 bamboo-jzy <bamboomail_j@163.com>
+All rights reserved.
+
+本软件及其源代码、文档、插图与随附资源（以下合称“本软件”）的著作权归作者所有。
+
+作者仅授予一项许可：在本人所有的设备上，以个人、非商业目的安装并运行本软件。
+
+除上述授权以及法律强制允许的情形外，未经作者事先书面许可，任何人不得：
+
+1. 将本软件或其任何部分用于商业目的，包括但不限于销售、租赁、收费下载、
+   广告变现，或作为付费产品或服务的一部分提供；
+2. 复制、摘录、引用、转载本软件的任何部分；
+3. 修改、翻译、反向工程、反编译或反汇编本软件；
+4. 再分发本软件或其衍生作品。
+
+本软件按“现状”提供，不附任何明示或默示的担保，包括但不限于适销性、
+特定用途适用性与不侵权的担保。在任何情况下，作者均不对因使用本软件
+而产生的任何索赔、损害或其他责任承担责任。
+
+--------------------------------------------------------------------------
+
+ZiFit
+Copyright (C) 2026 bamboo-jzy <bamboomail_j@163.com>
+All rights reserved.
+
+The copyright in this software, its source code, documentation, artwork and
+accompanying resources (collectively, "the Software") is owned by the author.
+
+The author grants one permission only: to install and run the Software on
+devices you own, for personal, non-commercial purposes.
+
+Except for that permission and as required by applicable law, no person may,
+without the prior written permission of the author:
+
+1. use the Software or any part of it for any commercial purpose, including
+   selling, renting, paid distribution, advertising monetization, or offering
+   it as part of a paid product or service;
+2. copy, excerpt, quote or republish any part of the Software;
+3. modify, translate, reverse engineer, decompile or disassemble the Software;
+4. redistribute the Software or any derivative work.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+USE OF THE SOFTWARE.

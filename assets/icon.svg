@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="自在健身图标">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="8" x2="98" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A6E5F"/>
+      <stop offset="1" stop-color="#3FC0A6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30" cy="24" r="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <rect width="108" height="108" rx="24" fill="url(#glow)"/>
+  <g fill="#FFFFFF" transform="translate(54 54) scale(4.5) translate(-12 -12)">
+    <path d="M4,5 C4.83,5 5.5,5.67 5.5,6.5 L5.5,17.5 C5.5,18.33 4.83,19 4,19 C3.17,19 2.5,18.33 2.5,17.5 L2.5,6.5 C2.5,5.67 3.17,5 4,5 Z"/>
+    <path d="M6.2,8 L6.8,8 C7.46,8 8,8.54 8,9.2 L8,14.8 C8,15.46 7.46,16 6.8,16 L6.2,16 C5.54,16 5,15.46 5,14.8 L5,9.2 C5,8.54 5.54,8 6.2,8 Z"/>
+    <path d="M9,10.5 L15,10.5 C15.83,10.5 16.5,11.17 16.5,12 C16.5,12.83 15.83,13.5 15,13.5 L9,13.5 C8.17,13.5 7.5,12.83 7.5,12 C7.5,11.17 8.17,10.5 9,10.5 Z"/>
+    <path d="M17.2,8 L17.8,8 C18.46,8 19,8.54 19,9.2 L19,14.8 C19,15.46 18.46,16 17.8,16 L17.2,16 C16.54,16 16,15.46 16,14.8 L16,9.2 C16,8.54 16.54,8 17.2,8 Z"/>
+    <path d="M20,5 C20.83,5 21.5,5.67 21.5,6.5 L21.5,17.5 C21.5,18.33 20.83,19 20,19 C19.17,19 18.5,18.33 18.5,17.5 L18.5,6.5 C18.5,5.67 19.17,5 20,5 Z"/>
+  </g>
+</svg>
