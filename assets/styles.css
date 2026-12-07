@@ -509,9 +509,9 @@ code { font-family: var(--mono); }
 .phone-cluster {
   position: relative;
   width: 100%;
-  max-width: 580px;
-  /* 后景手机旋转后最低约 660，留出 20 给说明行，避免文字压在机身上 */
-  height: 680px;
+  max-width: 620px;
+  /* 真实截图比例为 1080:2028；后景手机旋转后最低约 650，留出说明行 */
+  height: 660px;
   margin-inline: auto;
 }
 .visual-note {
@@ -569,16 +569,16 @@ code { font-family: var(--mono); }
     linear-gradient(180deg, #0c1915, #08120f);
 }
 .phone--front {
-  width: 272px;
-  height: 590px;
+  width: 300px;
+  height: 549px;
   left: 50%;
   top: 8px;
   transform: translateX(-50%) rotate(-2.2deg);
   z-index: 3;
 }
 .phone--back {
-  width: 250px;
-  height: 542px;
+  width: 276px;
+  height: 504px;
   top: 88px;
   opacity: .82;
   filter: saturate(.86) brightness(.92);
@@ -592,6 +592,25 @@ code { font-family: var(--mono); }
   right: 0;
   transform: rotate(11deg) translateY(14px);
   z-index: 2;
+}
+
+/* 真实截图：静态手机壳。截图本身是 1080×2028，按同比例出框，避免裁切。 */
+.phone--still {
+  position: relative;
+  width: min(340px, 100%);
+  height: auto;
+  aspect-ratio: 1080 / 2028;
+  margin-inline: auto;
+  transform: none;
+  z-index: auto;
+}
+.phone__screen > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* 状态栏 */
@@ -1718,9 +1737,9 @@ code { font-family: var(--mono); }
 /* ---------- 响应式 ---------- */
 
 @media (max-width: 1120px) {
-  .phone-cluster { max-width: 540px; height: 640px; }
-  .phone--front { width: 256px; height: 556px; }
-  .phone--back { width: 232px; height: 504px; top: 84px; }
+  .phone-cluster { max-width: 580px; height: 630px; }
+  .phone--front { width: 280px; height: 512px; }
+  .phone--back { width: 258px; height: 470px; top: 84px; }
   .float-chip--timer { left: -2px; }
   .float-chip--protein { right: -4px; }
 }
@@ -1729,9 +1748,9 @@ code { font-family: var(--mono); }
   .hero__inner { grid-template-columns: minmax(0, 1fr); }
   .hero__copy { max-width: 640px; }
   .hero__visual { margin-top: 22px; }
-  .phone-cluster { height: 660px; max-width: 560px; }
-  .phone--front { width: 268px; height: 582px; }
-  .phone--back { width: 242px; height: 526px; }
+  .phone-cluster { height: 620px; max-width: 580px; }
+  .phone--front { width: 268px; height: 489px; }
+  .phone--back { width: 242px; height: 440px; top: 84px; }
   .split,
   .duo { grid-template-columns: minmax(0, 1fr); }
   .split--reverse .split__copy,
@@ -1767,10 +1786,11 @@ code { font-family: var(--mono); }
     top: auto;
     transform: rotate(-1.4deg);
     margin-inline: auto;
-    width: min(272px, 78vw);
+    width: min(300px, 78vw);
     height: auto;
-    aspect-ratio: 272 / 590;
+    aspect-ratio: 1080 / 2028;
   }
+  .phone--still { width: min(340px, 88vw); }
   .float-chip { display: none; }
   .visual-note { margin-top: 16px; }
   .set-row { grid-template-columns: 20px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 24px; gap: 6px; font-size: 12px; }
