@@ -92,9 +92,10 @@
     }
   }
 
-  /* 复制 SHA-256 */
+  /* 复制（SHA-256 / 群号） */
   Array.prototype.forEach.call(document.querySelectorAll("[data-copy]"), function (btn) {
     var timer = 0;
+    var idleLabel = btn.textContent;
     btn.addEventListener("click", function () {
       var text = btn.getAttribute("data-copy") || "";
       var done = function (label) {
@@ -102,7 +103,7 @@
         btn.classList.add("is-copied");
         window.clearTimeout(timer);
         timer = window.setTimeout(function () {
-          btn.textContent = "复制";
+          btn.textContent = idleLabel;
           btn.classList.remove("is-copied");
         }, 1800);
       };
@@ -111,16 +112,16 @@
         navigator.clipboard.writeText(text).then(function () {
           done("已复制");
         }).catch(function () {
-          selectFallback(text, done);
+          selectFallback(btn, done);
         });
       } else {
-        selectFallback(text, done);
+        selectFallback(btn, done);
       }
     });
   });
 
-  function selectFallback(text, done) {
-    var code = document.getElementById("sha256");
+  function selectFallback(btn, done) {
+    var code = document.getElementById(btn.getAttribute("data-copy-target") || "sha256");
     var ok = false;
     try {
       var range = document.createRange();
